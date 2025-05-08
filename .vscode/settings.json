@@ -1,0 +1,24 @@
+{
+    "files.associations": {
+        "stdio.h": "c",
+        "cstdlib": "c",
+        "errno.h": "c",
+        "random": "cpp",
+        "array": "cpp",
+        "string": "cpp",
+        "string_view": "cpp",
+        "ranges": "cpp",
+        "span": "cpp",
+        "unistd.h": "c",
+        "wiringx.h": "c",
+        "gpio.h": "c",
+        "stdlib.h": "c",
+        "stdint.h": "c",
+        "gjn.h": "c",
+        "fcntl.h": "c",
+        "move.h": "c",
+        "cstdint": "c",
+        "ira.h": "c",
+        "hc05.h": "c"
+    }
+}
